@@ -1,17 +1,25 @@
-# ember_fitness
+# Ember Fitness
 
-A new Flutter project.
+Ember Fitness is a Flutter app for tracking activity, reviewing fitness trends, and building consistent exercise habits. It includes activity summaries, progress insights, streaks, health information, and account features.
+
+## Features
+
+- Sign in and account management with Firebase Authentication
+- Activity summaries and progress charts
+- Fitness insights and streak tracking
+- Health data, notifications, and profile settings
+- Firebase integration for app data
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Requirements
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK with Dart 3.11 or later
+- Firebase configuration for the platforms you want to run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Run the app
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
